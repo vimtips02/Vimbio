@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Join Telegram</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f2027;
+    color: white;
+    text-align: center;
+}
+
+/* Banner (FULL visible, no crop) */
+.banner img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Container */
+.container {
+    max-width: 420px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Text */
+h2 {
+    margin: 15px 0 5px;
+    font-size: 22px;
+}
+
+.highlight {
+    color: #00eaff;
+    font-weight: bold;
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+/* Button (Glow Animation) */
+.telegram-btn {
+    display: block;
+    margin: 25px 0;
+    padding: 18px;
+    border-radius: 14px;
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    background: linear-gradient(45deg, #0088cc, #00c6ff);
+    box-shadow: 0 0 15px rgba(0,136,204,0.7);
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% { box-shadow: 0 0 10px rgba(0,136,204,0.6); }
+    50% { box-shadow: 0 0 30px rgba(0,136,204,1); }
+    100% { box-shadow: 0 0 10px rgba(0,136,204,0.6); }
+}
+
+/* Counter */
+.counter {
+    font-size: 14px;
+    color: #aaa;
+}
+</style>
+
+</head>
+<body>
+
+<!-- 🔥 Banner -->
+<div class="banner">
+    <!-- এখানে তোমার image -->
+    <img src="banner.png" alt="banner">
+</div>
+
+<div class="container">
+
+    <h2>🔥 Premium Apps একদম FREE!</h2>
+
+    <div class="highlight">
+        🎬 CapCut Premium | ✨ Remini | 🎵 Bongo
+    </div>
+
+    <p>🚀 আরও অনেক Mod Apps পেতে এখনই Telegram-এ জয়েন করুন 👇</p>
+
+    <!-- Button -->
+    <a class="telegram-btn" href="https://t.me/+DeKdY2qqUoViZDNl" onclick="trackClick()">
+        🚀 Join Telegram Now
+    </a>
+
+    <!-- Counter -->
+    <div class="counter">
+        👥 Joined Today: <span id="clickCount">0</span>
+    </div>
+
+</div>
+
+<script>
+// Smart fake counter (looks real)
+function trackClick() {
+    let count = localStorage.getItem('clicks') || 1250;
+    count = parseInt(count) + Math.floor(Math.random()*5 + 2);
+    localStorage.setItem('clicks', count);
+    document.getElementById('clickCount').innerText = count;
+}
+
+window.onload = function() {
+    let count = localStorage.getItem('clicks') || 1250;
+    document.getElementById('clickCount').innerText = count;
+
+    // Auto redirect (5 sec → user দেখতে পারবে)
+    setTimeout(function() {
+        window.location.href = "https://t.me/+DeKdY2qqUoViZDNl";
+    }, 5000);
+}
+</script>
+
+</body>
+</html>
